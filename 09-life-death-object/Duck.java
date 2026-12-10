@@ -1,18 +1,16 @@
 public class Duck {
-  int size;
+    int size;
+    public Duck(int duckSize) {
+        System.out.println("Quack");
+        size = duckSize;
+        System.out.println("size is " + size);
+    }
 
-  public Duck() {
-  }
-
-  public Duck(int duckSize) {
-    System.out.println("Quack");
-
-    size = duckSize;
-
-    System.out.println("size is " + size);
-  }
+    public Duck(){
+        size = 27;
+        System.out.println("size is "+size);
+    }
 }
-
 // terrible way to provide a default value:
 //public Duck(int newSize) {
 //  if (newSize == 0) {
